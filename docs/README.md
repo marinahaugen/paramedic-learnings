@@ -4,6 +4,8 @@ This example application is designed as a course case for agentic coding in team
 
 The goal of the application is to make operational learning and evidence searchable, explainable, traceable, and continuously improvable. New information arrives from multiple sources, is interpreted and structured by a language model, and is then handled in a workflow where AI suggests changes and humans approve them.
 
+> Subscriptions and notifications are outside the current backlog.
+
 ## Why This Application Exists
 
 In ambulance services and other prehospital settings, practice evolves continuously based on field experience, research, policy updates, equipment changes, and structured debriefs. At the same time, it is difficult to maintain a shared understanding of:

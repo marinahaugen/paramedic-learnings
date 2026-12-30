@@ -105,6 +105,7 @@ As a contributor, I want to submit a source, such as a debrief report or a resea
 Possible acceptance criteria:
 
 - capture title, date, source type, and free-text content or summary
+- capture metadata that fits the source type, such as a citation for a research finding
 - support a small fixed list of source types, including debrief report and research finding
 - save the submission as a source item
 - show the source type in the source view
@@ -135,7 +136,7 @@ Possible acceptance criteria:
 
 ### Story 10: Flag possible conflict
 
-Depends on: Story 9. Also needs access to a language model.
+Depends on: Story 8 and Story 9. Also needs access to a language model.
 
 As a topic owner, I want the system to flag when new information may conflict with current guidance so that I can review it quickly.
 
