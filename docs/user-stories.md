@@ -53,7 +53,8 @@ As an ambulance clinician, I want to search topics by keyword so that I can find
 Possible acceptance criteria:
 
 - provide a text search input
-- return matching topics based on title or content
+- return topics where the title or summary matches the keyword
+- optional extra: also search the full guidance text
 - show an empty state when no topics match
 
 ### Story 4: Filter topics by area
