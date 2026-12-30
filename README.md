@@ -2,7 +2,7 @@
 
 A knowledge platform for ambulance personnel: capture and improve operational guidance ("topics") with AI-assisted analysis and human approval.
 
-> **Course project** — This repository is the empty starting point for a two-day agentic development course. The infrastructure (Next.js, Drizzle, Postgres, Tailwind, Zod) is wired up; the domain is yours to build. See [docs/user-stories.md](docs/user-stories.md) for the backlog.
+> **Course project** — This repository is the empty starting point for a one-day agentic development course. The infrastructure (Next.js, Drizzle, Postgres, Tailwind, Zod) is wired up; the domain is yours to build. See [docs/user-stories.md](docs/user-stories.md) for the backlog.
 
 ## Getting Started
 
@@ -32,7 +32,7 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Where to Start
 
-The backlog is in [docs/user-stories.md](docs/user-stories.md). Begin with **Story 1: Create a topic manually** — every other story builds on having topics in the database.
+The backlog is in [docs/user-stories.md](docs/user-stories.md). Begin with **Story 1: Create a topic manually**, then do Story 2 and Story 5. Those three are the core for the day, and Story 3 is a bonus.
 
 Once you define your first table in `src/db/schema.ts`, generate and apply the migration:
 
