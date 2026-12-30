@@ -30,6 +30,20 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000).
 
+### Tests
+
+```bash
+# Run all tests once
+npm test
+
+# Run one file
+npm test -- src/app/page.test.tsx
+```
+
+The tests need `npm install`, but no database, dev server or `.env.local`. They use no fixed port, so you can run them in several worktrees at once. Run `npm install` in each worktree first.
+
+Put a test next to the code it covers and end its name with `.test.ts` or `.test.tsx`. See [src/app/page.test.tsx](src/app/page.test.tsx) for an example.
+
 ## Where to Start
 
 The backlog is in [docs/user-stories.md](docs/user-stories.md). Begin with **Story 1: Create a topic manually**, then do Story 2 and Story 5. Those three are the core for the day, and Story 3 is a bonus.
@@ -47,3 +61,4 @@ npx drizzle-kit migrate
 - React + Tailwind CSS
 - PostgreSQL + Drizzle ORM
 - Zod for validation
+- Vitest + Testing Library for tests
