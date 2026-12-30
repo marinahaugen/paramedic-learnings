@@ -8,7 +8,7 @@ A knowledge platform for ambulance personnel: capture and improve operational gu
 
 ### Prerequisites
 
-- Node.js 18+
+- Node.js 22.13+ (24 LTS recommended)
 - PostgreSQL — or Docker (the repo includes `docker-compose.yml` for a local Postgres on port 15432)
 
 ### Setup
